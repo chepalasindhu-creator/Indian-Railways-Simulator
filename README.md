@@ -25,4 +25,6 @@ The GitHub Actions workflow in `.github/workflows/android-debug.yml` attempts a 
 3. Route-by-route scenery, stations, signals and timetables
 4. AI traffic, scenarios, save system and online features
 
-A nationwide, fully realistic simulator requires extensive original/licensed 3D assets, route data, sound, testing and staged development. It cannot be completed in one upload.
+A nationwide, fully realistic simulator requires extensive original/licensed 3D assets, route data, sound, testing and staged development.
+
+<!-- Android build retry: export preset is now committed on main. -->
